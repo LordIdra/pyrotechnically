@@ -30,15 +30,13 @@ repositories {
 
 // Get dependency versions from gradle.properties
 val rebarVersion = project.properties["rebar.version"] as String
-val pylonVersion = project.properties["pylon.version"] as String
 val minecraftVersion = project.properties["minecraft.version"] as String
 
 // Download dependencies
 dependencies {
-    library(kotlin("stdlib"))
+    compileOnly(kotlin("stdlib"))
     compileOnly("io.papermc.paper:paper-api:$minecraftVersion.build.+")
-    compileOnly("io.github.pylonmc:pylon-core:$rebarVersion")
-    compileOnly("io.github.pylonmc:pylon-base:$pylonVersion")
+    compileOnly("io.github.pylonmc:rebar:$rebarVersion")
 }
 
 // Settings for IntelliJ
@@ -65,7 +63,7 @@ bukkit {
     main = project.properties["main-class"] as String
     version = project.version.toString()
     apiVersion = minecraftVersion
-    depend = listOf("Rebar", "Pylon")
+    depend = listOf("Rebar")
     load = BukkitPluginDescription.PluginLoadOrder.STARTUP
 }
 
@@ -83,11 +81,6 @@ tasks.runServer {
     // Download rebar and add it to the plugins folder
     downloadPlugins {
         github("pylonmc", "rebar", rebarVersion, "rebar-$rebarVersion.jar")
-    }
-
-    // Download pylon and add it to the plugins folder
-    downloadPlugins {
-        github("pylonmc", "pylon", pylonVersion, "pylon-$pylonVersion.jar")
     }
 
     maxHeapSize = "2G"

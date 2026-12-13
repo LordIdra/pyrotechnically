@@ -1,0 +1,95 @@
+fuels:
+  minecraft:charcoal:
+    thrust: 1.0
+  minecraft:sulfur:
+    thrust: 1.55
+  minecraft:gunpowder:
+    thrust: 1.72
+
+inhibitors_accelerators:
+  minecraft:nether_quartz:
+    amount: 0.36
+  minecraft:calcite:
+    amount: 0.53
+  minecraft:sand:
+    amount: 0.82
+  minecraft:copper_nugget:
+    amount: 1.22
+  minecraft:iron_nugget:
+    amount: 1.34
+  minecraft:gold_nugget:
+    amount: 1.65
+
+smokers:
+  minecraft:redstone:
+    type: smokeless
+  minecraft:seeds:
+    type: campfire
+  minecraft:pumpkin_seeds:
+    type: campfire
+  minecraft:melon_seeds:
+    type: campfire
+  minecraft:beetroot_seeds:
+    type: campfire
+  minecraft:oak_leaves:
+    type: blocky
+  minecraft:spruce_leaves:
+    type: blocky
+  minecraft:birch_leaves:
+    type: blocky
+  minecraft:jungle_leaves:
+    type: blocky
+  minecraft:acacia_leaves:
+    type: blocky
+  minecraft:dark_oak_leaves:
+    type: blocky
+  minecraft:mangrove_leaves:
+    type: blocky
+  minecraft:cherry_leaves:
+    type: blocky
+  minecraft:pale_oak_leaves:
+    type: blocky
+  minecraft:azalea_leaves:
+    type: blocky
+  minecraft:flowering_azalea_leaves:
+    type: blocky
+  minecraft:red_poplar_leaves:
+    type: blocky
+  minecraft:orange_poplar_leaves:
+    type: blocky
+  minecraft:yellow_poplar_leaves:
+    type: blocky
+
+trailers:
+  minecraft:white_dye:
+    material: white_concrete
+  minecraft:light_gray_dye:
+    material: light_gray_concrete
+  minecraft:gray_dye:
+    material: gray_concrete
+  minecraft:red_dye:
+    material: red_concrete
+  minecraft:orange_dye:
+    material: orange_concrete
+  minecraft:yellow_dye:
+    material: yellow_concrete
+  minecraft:lime_dye:
+    material: lime_concrete
+  minecraft:green_dye:
+    material: green_concrete
+  minecraft:cyan_dye:
+    material: cyan_concrete
+  minecraft:light_blue_dye:
+    material: light_blue_concrete
+  minecraft:purple_dye:
+    material: purple_concrete
+  minecraft:magenta_dye:
+    material: magenta_concrete
+  minecraft:pink_dye:
+    material: pink_concrete
+  minecraft:black_dye:
+    material: black_concrete
+  minecraft:brown_dye:
+    material: brown_concrete
+  minecraft:blue_dye:
+    material: blue_concrete

@@ -1,1 +1,37 @@
-addon: "Example Addon"
+addon: "Pyrotechnically"
+
+item:
+  propulsion_segment:
+    name: "Propulsion Segment"
+
+segment:
+  thrust: "<arrow> <attr>Thrust:</attr> %thrust%"
+  burn_time: "<arrow> <attr>Burn time:</attr> %burn-time%"
+  smoke_modifier:
+    smokeless: "<arrow> <#fcfcfc>Smokeless"
+    blocky: "<arrow> <#939392>Smoky"
+    campfire: "<arrow> <#6d6d6d>Very smoky"
+  trail: "<arrow> %color% trail"
+
+color:
+  white: "White"
+  light_gray: "Light Gray"
+  gray: "Gray"
+  black: "Black"
+  brown: "Brown"
+  red: "Red"
+  orange: "Orange"
+  yellow: "Yellow"
+  lime: "Lime"
+  green: "Green"
+  cyan: "Cyan"
+  light_blue: "Light Blue"
+  blue: "Blue"
+  purple: "Purple"
+  magenta: "Magenta"
+  pink: "Pink"
+
+unit:
+  newtons:
+    one: "Newton"
+    other: "Newtons"
